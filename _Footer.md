@@ -1,1 +1,1 @@
-copy write molla@resume.com
+copyright molla@resume.com
